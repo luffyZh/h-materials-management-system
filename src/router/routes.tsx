@@ -1,4 +1,4 @@
-import { AlertTriangle, BarChart2, FileCheck, ShieldCheck } from 'lucide-react'
+import { AlertTriangle, BarChart2, ShieldCheck } from 'lucide-react'
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { PlaceholderPage } from '../components/PlaceholderPage'
 import { AppLayout } from '../layouts/AppLayout'
@@ -7,6 +7,8 @@ import { InspectionOnsite } from '../pages/InspectionOnsite'
 import { InventoryManagement } from '../pages/InventoryManagement'
 import { KnowledgeCenter } from '../pages/KnowledgeCenter'
 import { LedgerDetail } from '../pages/LedgerDetail'
+import { LicenseDetail } from '../pages/LicenseDetail'
+import { LicenseManagement } from '../pages/LicenseManagement'
 import { RoleManagement } from '../pages/RoleManagement'
 import { UserManagement } from '../pages/UserManagement'
 
@@ -17,21 +19,8 @@ export function AppRoutes() {
       <Route path="/app" element={<AppLayout />}>
         <Route index element={<Navigate to="dashboard" replace />} />
         <Route path="dashboard" element={<Dashboard />} />
-        <Route
-          path="license"
-          element={
-            <PlaceholderPage
-              title="许可证管理"
-              icon={<FileCheck size={32} />}
-              features={[
-                '许可证申请 (新增/变更/延续/注销)',
-                'AI 智能预审 (形式审查)',
-                '专家实质审查 (法规比对)',
-                '许可证发证与制证管理',
-              ]}
-            />
-          }
-        />
+        <Route path="license" element={<LicenseManagement />} />
+        <Route path="license/detail" element={<LicenseDetail />} />
         <Route path="inspection" element={<Navigate to="plan" replace />} />
         <Route
           path="inspection/plan"

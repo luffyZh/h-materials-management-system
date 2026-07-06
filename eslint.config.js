@@ -6,7 +6,7 @@ import tseslint from 'typescript-eslint'
 import { defineConfig, globalIgnores } from 'eslint/config'
 
 export default defineConfig([
-  globalIgnores(['dist']),
+  globalIgnores(['dist', 'H材料智能化综合管理系统 Demo (含许可证AI审查).tsx']),
   {
     files: ['**/*.{ts,tsx}'],
     extends: [

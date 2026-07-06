@@ -34,6 +34,39 @@ export const MOCK_CHAT_HISTORY: ChatMessage[] = [
   },
 ]
 
+export const MOCK_LICENSE_LIST = [
+  {
+    id: 'APP-2026-089',
+    company: '东方同位素医疗公司',
+    type: '新增申请',
+    material: '钚-239',
+    date: '2026-07-05',
+    status: '待实质审查',
+    aiPreCheck: '通过',
+    aiRisk: '中',
+  },
+  {
+    id: 'APP-2026-088',
+    company: '北方核燃料组件厂',
+    type: '变更申请',
+    material: '低浓缩铀',
+    date: '2026-07-04',
+    status: '待形式审查',
+    aiPreCheck: '材料缺失',
+    aiRisk: '低',
+  },
+  {
+    id: 'APP-2026-085',
+    company: '南方核技术研究所',
+    type: '延续申请',
+    material: '天然铀',
+    date: '2026-07-01',
+    status: '已发证',
+    aiPreCheck: '通过',
+    aiRisk: '低',
+  },
+]
+
 export const MOCK_USERS = [
   { id: 'U001', name: '张建国', account: 'zhangjg', role: '审查专家', dept: '核材料审批处', status: '正常', lastLogin: '2026-07-05 09:12' },
   { id: 'U002', name: '李明', account: 'liming', role: '现场视察员', dept: '监督检查二处', status: '正常', lastLogin: '2026-07-04 14:30' },
